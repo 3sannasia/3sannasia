@@ -1,4 +1,3 @@
-### Hi
 #### 🔭 I’m currently working on ...
 - Agent Evaluation Harness
 - Spatial Computing App for VR Systems
